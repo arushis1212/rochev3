@@ -14,6 +14,8 @@ In a simulation starting with the yarn captured, the hook pulls 11.95 mm of addi
 
 A spring-loaded cam and a 0.8 mm steel pushrod brake the receiver fork. The subassembly includes the generated cam flank, both guide rails and a benchmark that starts the modeled fork at 181 mm/s. A separate indexed latch holds the receiver under load and moves out of the yarn path for cast-off. [Fork brake and simulation](cad/fork_brake/README.md) · [Indexed latch and native interface tests](cad/indexed_latch/README.md)
 
+Two flush outlet shoes move under a profiled cam while the fixed lips guide the yarn. The example reconstructs one driven stroke and its roller path from the dimensions used to generate the CAD. [Outlet shoe and drive](cad/outlet_shoe/README.md)
+
 A seven-leg jaw trajectory passes through both measured loop openings in sequence. The example includes the loop centerlines, the receiver and station STEP files, and a test that replays the clearance against 752 components. [Replay the two-aperture path](docs/CASTOFF.md#aiming-the-receiver-through-both-held-loops)
 
 A tilted receiver can reach both parked yarn loops in the nominal model. Its two fingers enter on parallel paths, and a crossbolt closes the opening around a strand from each loop. At a stationary 2.060672 mm gate opening, the model resolves 3.227 mN of normal load on the receiving needle. A transient replay lets both yarn spans move, finds their first mutual contact, and reconstructs the load on the needle over 132 time steps. [Reproduce the receiver geometry](docs/TWO_LOOP_RECEIVER.md)

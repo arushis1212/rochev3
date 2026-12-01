@@ -1,0 +1,57 @@
+{
+  "type": "Bench cam drive for one 0.100 mm shoe stroke on the physical OUT fixture",
+  "anchor_front_XZ_mm": [
+    115,
+    233
+  ],
+  "anchor_side_YZ_mm": [
+    406,
+    234.5
+  ],
+  "anchor_fastener": "M1.6 x 5; 2.0 mm bracket; 3.0 mm body engagement; pilot bore 1.25 mm",
+  "frame_material": "Aluminium, nominal mass density 0.00270 g/mm3",
+  "rail_anchors_x_mm": [
+    110.8,
+    125
+  ],
+  "leaf_free_y_mm": [
+    383,
+    393
+  ],
+  "leaf_thickness_x_mm": 0.2,
+  "leaf_height_z_mm": 3,
+  "leaf_preload_deflection_mm": 0.25,
+  "cam_pitch_radius_mm": 16,
+  "roller_radius_mm": 1,
+  "cam_axis_mm": [
+    104.0,
+    386.5
+  ],
+  "cam_base_z_mm": 245.5,
+  "cam_width_mm": 2,
+  "cam_shaft_radius_mm": 2,
+  "roller_axle_radius_mm": 0.5,
+  "shaft_rate_rad_s": 45,
+  "feed_ramp_s": 5e-05,
+  "traverse_mm_s": 60,
+  "stroke_mm": 0.1,
+  "hold_s": 0.002,
+  "return_ramp_s": 0.001,
+  "return_mm_s": 35,
+  "machining_profile_allowance_mm": 0.002,
+  "material": "Alleima 12R11 cold rolled 1500 MPa grade, E=185000 MPa. Catalog nominal 0.2% proof stress 1375 MPa; verify actual strip temper.",
+  "assumptions": "One commissioning pulse. Shoe/yarn surface friction and pad-backing sliding friction must be characterized. Independent drive angle is defined with zero speed of the shoe at station 024.",
+  "feed_stop_ramp_s": 0.00025,
+  "reinforcing_web_xy_bounds_mm": [
+    116.95,
+    119.15,
+    395.7,
+    402.76
+  ],
+  "reinforcing_flange_xy_bounds_mm": [
+    112.54,
+    123.46,
+    402.48,
+    402.92
+  ]
+}

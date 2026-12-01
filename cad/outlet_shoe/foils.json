@@ -1,0 +1,33 @@
+{
+  "coordinates": "mm, installed machine axes",
+  "design_use": "Finite-stroke commissioning insert study for the real OUT station",
+  "shoe_x_mm": [
+    112.5,
+    123.5
+  ],
+  "shoe_y_mm": [
+    402.8,
+    405.9
+  ],
+  "tongue_x_mm": [
+    117.25,
+    118.75
+  ],
+  "tongue_outside_y_mm": 395.5,
+  "face_z_mm": [
+    237.75,
+    238.25
+  ],
+  "thickness_mm": 0.075,
+  "one_sided_travel_mm": 0.1,
+  "pocket_radial_clearance_mm": 0.022,
+  "backing_gap_mm": 0,
+  "sheet_density_g_mm3": 0.0079,
+  "young_N_mm2": 185000,
+  "strip_property_reference": "https://www.alleima.com/en/technical-center/material-datasheets/strip-steel/alleima-12r11/",
+  "nominal_friction": 0.24,
+  "physical_receiving_part": [
+    "NIP_NS06_lower_pad_OUT",
+    "NIP_NS07_upper_pad_OUT"
+  ]
+}

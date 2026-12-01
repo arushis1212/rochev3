@@ -14,6 +14,8 @@ In a simulation starting with the yarn captured, the hook pulls 11.95 mm of addi
 
 A spring-loaded cam and a 0.8 mm steel pushrod brake the receiver fork. The subassembly includes the generated cam flank, both guide rails and a benchmark that starts the modeled fork at 181 mm/s. A separate indexed latch holds the receiver under load and moves out of the yarn path for cast-off. [Fork brake and simulation](cad/fork_brake/README.md) · [Indexed latch and native interface tests](cad/indexed_latch/README.md)
 
+An overhead cam opens the outlet vertically while a keyed carriage continues the horizontal feed. The two-axis model includes the spring-loaded roller, both outlet pads, and the stroke calculation. [Outlet lift and motion benchmark](cad/outlet_lift/README.md)
+
 Two flush outlet shoes move under a profiled cam while the fixed lips guide the yarn. The example reconstructs one driven stroke and its roller path from the dimensions used to generate the CAD. [Outlet shoe and drive](cad/outlet_shoe/README.md)
 
 A seven-leg jaw trajectory passes through both measured loop openings in sequence. The example includes the loop centerlines, the receiver and station STEP files, and a test that replays the clearance against 752 components. [Replay the two-aperture path](docs/CASTOFF.md#aiming-the-receiver-through-both-held-loops)

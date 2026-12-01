@@ -1,0 +1,53 @@
+{
+  "units": "mm, s, N",
+  "control": {
+    "lift1": 0.25,
+    "rise1": 0.002,
+    "lift2": 0.75,
+    "rise2": 0.015,
+    "hold": 0.05,
+    "fall": 0.02,
+    "omega_rad_s": 45
+  },
+  "base_pitch_radius": 18,
+  "roller_radius": 1.25,
+  "shaft_center_yz": [
+    406.1,
+    274
+  ],
+  "cam_width_x": [
+    116.5,
+    119.5
+  ],
+  "roller_width_x": [
+    116.25,
+    119.75
+  ],
+  "cam_axis_x_mm": [
+    106,
+    134
+  ],
+  "closed_z": 238.25,
+  "guide_bore_diameter": 2.5,
+  "guide_diameter": 2.48,
+  "spring": {
+    "wire_diameter": 0.4,
+    "mean_diameter": 3.2,
+    "active_turns": 7,
+    "total_turns": 9,
+    "free_length": 9.5,
+    "installed_length": 6,
+    "shear_modulus_N_mm2": 70000,
+    "number": 2
+  },
+  "fixed_posts_x": [
+    109,
+    127
+  ],
+  "post_y": 406.1,
+  "bridge_shelf_z": 245.2,
+  "closed_roller_center_z": 256,
+  "shoe_clearance_diametral": 0.012,
+  "stock": "Aluminium stage; steel shaft, dowels, springs and foils. Machined surfaces; printed fixture jigs only.",
+  "limits": "Starter phase matches stock planes and preserves moving footprint. This is a proposed finite hardware stage on the registered yarn. Material compression, bearing play and instantaneous dynamic response need validation."
+}

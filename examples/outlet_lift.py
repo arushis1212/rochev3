@@ -10,13 +10,19 @@ K=C['control']
 def smooth(u):
     return (u**3*(10+u*(-15+6*u)),30*u**2*(u-1)**2,60*u*(2*u**2-3*u+1))
 
-def lift(t):
+def lift(t, shaft_rate_rad_s=None):
+    """Return height, speed and acceleration from the same cam at constant shaft rate."""
+    rate = K['omega_rad_s'] if shaft_rate_rad_s is None else shaft_rate_rad_s
+    if not np.isfinite(rate) or rate <= 0.:
+        raise ValueError('Shaft rate must be finite and positive')
+    ratio = rate / K['omega_rad_s']
+    t = t * ratio
     out=np.zeros(3)
     start=0.
     for height, duration in ((K['lift1'],K['rise1']),(K['lift2'],K['rise2']),(0.,K['hold']),(-K['lift1']-K['lift2'],K['fall'])):
         if t<start+duration:
             h,v,a=smooth(max(0.,(t-start)/duration))
-            return out+height*np.array([h,v/duration,a/duration**2])
+            return out+height*np.array([h,v*ratio/duration,a*(ratio/duration)**2])
         out[0]+=height
         start+=duration
     return out

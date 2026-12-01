@@ -1,0 +1,33 @@
+{
+  "main": {
+    "free_length_mm": 9.5,
+    "centerline_z_extent_mm": 9.100000200000009,
+    "wire_section_diameter_mm": 0.4,
+    "wire_length_mm": 90.9777532481898,
+    "centerline_xy_extent_mm": [
+      3.2000027937736975,
+      3.20000020000001
+    ],
+    "centerline_note": "Winding path with 0.025 mm nominal end-turn pitch allowance before grinding. Grind end seats to the specified free length; select by measured force curve."
+  },
+  "key": {
+    "free_length_mm": 4.08,
+    "centerline_z_extent_mm": 3.850000200000005,
+    "wire_section_diameter_mm": 0.23,
+    "wire_length_mm": 40.34218394746246,
+    "centerline_xy_extent_mm": [
+      1.420001350987078,
+      1.4200002000000018
+    ],
+    "centerline_note": "Winding path with 0.025 mm nominal end-turn pitch allowance before grinding. Grind end seats to the specified free length; select by measured force curve."
+  },
+  "keeper": {
+    "stress_free_blank_xyz_mm": [
+      0.5,
+      3.084171625414964,
+      0.1
+    ],
+    "installation_angle_deg": 7.178031165614063,
+    "required_witness_deflection_mm": 0.14
+  }
+}

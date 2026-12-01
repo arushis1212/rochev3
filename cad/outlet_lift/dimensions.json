@@ -48,6 +48,16 @@
   "bridge_shelf_z": 245.2,
   "closed_roller_center_z": 256,
   "shoe_clearance_diametral": 0.012,
-  "stock": "Aluminium stage; steel shaft, dowels, springs and foils. Machined surfaces; printed fixture jigs only.",
-  "limits": "Starter phase matches stock planes and preserves moving footprint. This is a proposed finite hardware stage on the registered yarn. Material compression, bearing play and instantaneous dynamic response need validation."
+  "stock": "Aluminium frame, upper carrier, lower NS04 fixture and extended NS01 rail. C26000 brass platen inserts. Steel shaft, guided pins, springs and foils. Print setup jigs; machine load-bearing datums.",
+  "limits": "Starter phase matches stock planes and preserves moving footprint. This is a proposed finite hardware stage on the registered yarn. Material compression, bearing play and instantaneous dynamic response need validation.",
+  "operating_modes": {
+    "profile_reference_rad_s": 45,
+    "registered_outlet_rate_rad_s": 22.5,
+    "registered_rises_ms": [
+      4,
+      30
+    ],
+    "horizontal_cam_rate_rad_s": 45,
+    "open_hold": "Index in constant-radius dwell and resume only after downstream draw."
+  }
 }

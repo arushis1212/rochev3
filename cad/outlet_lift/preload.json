@@ -1,0 +1,40 @@
+{
+  "application": "Keep the upper foil on its datum while it opens under negligible yarn force. Bias the drive pin against one side through the horizontal stroke.",
+  "stock_E_MPa": 185000,
+  "stock_G_MPa": 70000,
+  "datum_contacts": {
+    "jaw_guide_hole_diameter": 2.5,
+    "key_bore_center_x": 118.006,
+    "key_diameter": 1.1,
+    "bore_diameter": 1.112
+  },
+  "keeper_leaves": {
+    "centers_x": [
+      116.6,
+      119.51
+    ],
+    "width_mm": 0.5,
+    "thickness_mm": 0.1,
+    "root_end_y": 394.66,
+    "tip_y": 397.32,
+    "root_top_z": 238.125,
+    "working_tip_z": 238.32,
+    "free_overtravel_z": 0.14,
+    "end_fillet_radius": 0.018,
+    "clamped_root_length": 0.4
+  },
+  "key_spring": {
+    "mean_diameter": 1.42,
+    "wire_diameter": 0.23,
+    "active_turns": 7,
+    "total_turns": 9,
+    "free_length": 4.08,
+    "fixed_seat_x": 113.6,
+    "closed_shoe_seat_x": 116.98,
+    "axis_y": 395.15,
+    "axis_z": 240.15,
+    "guide_rod_diameter": 1,
+    "guide_tip_x": 116.9
+  },
+  "limits": "Prepare the keeper strip with the specified straight inclined root and grind the contact edges before test. Fixed normal clamp alignment and actual coefficients need bench calibration."
+}

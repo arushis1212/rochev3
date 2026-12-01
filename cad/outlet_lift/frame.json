@@ -1,0 +1,63 @@
+{
+  "design": "Rear-bolted triangulated outlet frame",
+  "bracket": "NIP_NS01_fairlead_bracket_extended",
+  "anchor_x": [
+    105,
+    125
+  ],
+  "anchor_y": 419,
+  "bolt": "M3 x 18 from below existing beam",
+  "through_diameter_mm": 3.2,
+  "tap_pilot_mm": 2.5,
+  "tap_diameter_mm": 3,
+  "thread_engagement_mm": 6,
+  "plate_y": [
+    416,
+    422
+  ],
+  "plate_z": [
+    243,
+    247
+  ],
+  "cheek_x": [
+    [
+      101,
+      107
+    ],
+    [
+      129.75,
+      136
+    ]
+  ],
+  "cheek_outline_yz": [
+    [
+      399.7,
+      250.5
+    ],
+    [
+      405.5,
+      245.8
+    ],
+    [
+      416,
+      243
+    ],
+    [
+      425.2,
+      243
+    ],
+    [
+      425.2,
+      278.8
+    ],
+    [
+      412.8,
+      282
+    ],
+    [
+      400.1,
+      278.3
+    ]
+  ],
+  "materials": "Machine the reinforced frame, drilled NS01 support rail and original-geometry NS04 lower body in aluminium. Structural study assumes E = 69 GPa, Poisson ratio 0.33 and bonded mounting interfaces."
+}

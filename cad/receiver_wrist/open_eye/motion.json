@@ -1,0 +1,41 @@
+{
+  "units": "mm, s",
+  "free_yarn_radius_mm": 0.3,
+  "skin_tolerance_mm": 1e-07,
+  "gate_angle_deg": 90,
+  "intervals": [
+    {
+      "file": "material_1.npz",
+      "duration_s": 1.2e-05,
+      "tool_translation_mm": [
+        0.0013999672511602057,
+        0.002980932103099576,
+        0.003415151895467261
+      ],
+      "start_material_sha256": "050f626e2fd1e45222fdb0a61bea0940368731aa62461ca0976dbd7ff1565508",
+      "end_material_sha256": "850dff385c0a9e21196c106dfea45edea46ecbb1b5c2729d4d37bdaf026481e9"
+    },
+    {
+      "file": "material_2.npz",
+      "duration_s": 1.62e-05,
+      "tool_translation_mm": [
+        0.0019102483414314975,
+        0.0034839554825225605,
+        0.0040650540884001884
+      ],
+      "start_material_sha256": "850dff385c0a9e21196c106dfea45edea46ecbb1b5c2729d4d37bdaf026481e9",
+      "end_material_sha256": "2a09a276a47e423f06d223d91fb2eb06152403c02dc1129e84c5e3d485a51b97"
+    },
+    {
+      "file": "material_3.npz",
+      "duration_s": 2.1870000000000002e-05,
+      "tool_translation_mm": [
+        0.002632791054992367,
+        0.0038989628803847154,
+        0.004684056268715153
+      ],
+      "start_material_sha256": "2a09a276a47e423f06d223d91fb2eb06152403c02dc1129e84c5e3d485a51b97",
+      "end_material_sha256": "dc2b22e1b497ff9320f2fd8b16a09101cb4bf0df725bc80bcf753d9992f80282"
+    }
+  ]
+}

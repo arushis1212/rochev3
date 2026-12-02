@@ -6,6 +6,8 @@ Roche explores how constrained yarn paths and repeatable tool motions can handle
 a deformable material without cameras. The first application is a manually
 actuated research prototype for stitch and swatch development.
 
+The open-eye clearance example follows the same strand through three consecutive simulated movements. It checks every yarn segment against the withdrawing hook, open gate and hinge pin. The smallest certified clearance in those three movements is 0.00369 mm. [Runnable example](examples/open_eye_sweep.py) · [STEP assembly and material trajectories](cad/receiver_wrist/open_eye)
+
 [![CAD views of the complete Roche machine and its stitch station, with the hook in orange, support bed in gold, and transfer mechanism in teal](docs/images/assembly.png)](cad/machine/generated/machine.step)
 
 *Both views use the same assembly pose. The detail shows how the closable hook (orange) sits beside the paired supports (gold) and transfer mechanism (teal).*

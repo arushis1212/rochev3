@@ -6,6 +6,8 @@ Roche explores how constrained yarn paths and repeatable tool motions can handle
 a deformable material without cameras. The first application is a manually
 actuated research prototype for stitch and swatch development.
 
+A three-land spindle register locates the spring-loaded jaw. A replay of 51 simulated load states checks bearing play, yarn compression and resistance to slip. The example includes the assumed contact stiffness and a procedure for measuring it on the intended yarn. [CAD and dimensions](cad/receiver_wrist/registered_squeeze) · [Contact model](examples/sprung_receiver.py)
+
 The open-eye clearance example follows the same strand through three consecutive simulated movements. It checks every yarn segment against the withdrawing hook, open gate and hinge pin. The smallest certified clearance in those three movements is 0.00369 mm. [Runnable example](examples/open_eye_sweep.py) · [STEP assembly and material trajectories](cad/receiver_wrist/open_eye)
 
 [![CAD views of the complete Roche machine and its stitch station, with the hook in orange, support bed in gold, and transfer mechanism in teal](docs/images/assembly.png)](cad/machine/generated/machine.step)

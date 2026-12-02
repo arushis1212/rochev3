@@ -1,0 +1,33 @@
+{
+  "journal_radii_mm": {
+    "leading": 0.06,
+    "rear": 0.09
+  },
+  "journal_faces_about_plus_u_deg": [
+    -65.0,
+    65.0
+  ],
+  "bore_radial_relief_mm": 0.005,
+  "head_ear_and_spindle_half_span_mm": 0.8128,
+  "shaft_key_to_round_transition_abs_w_mm": 0.179,
+  "clevis_inner_faces_abs_w_mm": 0.181,
+  "collar_abs_w_mm": 0.177,
+  "thrust_collar_radius_mm": 0.134,
+  "nominal_axial_float_each_side_mm": 0.0040000000000000036,
+  "opposing_register_clearance_mm": 0.0006,
+  "nominal_journal_max_du_mm": 0.0006,
+  "nominal_journal_max_abs_dv_mm": 0.0002797845948929991,
+  "lateral_insertion_mm": 0.0040000000000000036,
+  "twice_open_torque_proof_Nmm": 0.052802185233927795,
+  "radial_additions_mm": [
+    0.019690544027014284,
+    0.0016368546574335313,
+    0.019522988204532313
+  ],
+  "fixed_crown_radius_mm": 0.7,
+  "swinging_nose_radius_mm": 0.16,
+  "torque_at_registered_pose_Nmm": 0.005805735001631438,
+  "spring_rate_Nmm_rad": 0.015733606396217358,
+  "hypothesized_per_face_secant_N_per_mm": 1.0,
+  "mark_material_mm": 1073.0
+}

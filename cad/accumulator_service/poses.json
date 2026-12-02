@@ -1,0 +1,37 @@
+[
+  {
+    "state": "source",
+    "z_mm": 162.93800396510167,
+    "angle_deg": 130.36095524076777,
+    "nose_to_carrier_mm": 0.1999999999999602,
+    "pin_to_carrier_mm": 2.9380039651016716
+  },
+  {
+    "state": "apex",
+    "z_mm": 163.5444504208817,
+    "angle_deg": 143.98763096104705,
+    "nose_to_carrier_mm": 0.0,
+    "pin_to_carrier_mm": 3.5444504208817023
+  },
+  {
+    "state": "lift",
+    "z_mm": 164.1844504208817,
+    "angle_deg": 159.53567847611447,
+    "nose_to_carrier_mm": 0.0,
+    "pin_to_carrier_mm": 4.184450420881689
+  },
+  {
+    "state": "pin_handoff",
+    "z_mm": 160.0,
+    "angle_deg": 95.73917047726678,
+    "nose_to_carrier_mm": 0.0,
+    "pin_to_carrier_mm": 0.0
+  },
+  {
+    "state": "pin_only",
+    "z_mm": 160.0,
+    "angle_deg": 0.0,
+    "nose_to_carrier_mm": 5.5,
+    "pin_to_carrier_mm": 0.0
+  }
+]

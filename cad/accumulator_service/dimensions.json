@@ -1,0 +1,52 @@
+{
+  "revision": "front crank, bare service pin under the indexed carrier",
+  "pivot_xyz_mm": [
+    28.0,
+    0.0,
+    155.5
+  ],
+  "positive_angle_about": "-Y",
+  "cam_outer_radius_mm": 1.0,
+  "cam_eccentricity_mm": 5.0,
+  "plate_y_mm": [
+    391.65,
+    394.55
+  ],
+  "bushing_y_mm": [
+    391.48,
+    394.74
+  ],
+  "bushing_od_mm": 4.0,
+  "bushing_id_mm": 3.1,
+  "plate_bearing_bore_d_mm": 4.12,
+  "nose_y_mm": [
+    391.65,
+    413.35
+  ],
+  "nose_diameter_mm": 2.0,
+  "nose_hole_d_mm": 2.0,
+  "pivot_boss_r_mm": 3.6,
+  "nose_boss_r_mm": 2.1,
+  "drive_lug_r_mm": 2.3,
+  "drive_lug_local_xz_mm": [
+    10.0,
+    0.0
+  ],
+  "drive_lug_bore_d_mm": 2.15,
+  "M3_pin_length_mm": 35,
+  "pin_underhead_xyz_mm": [
+    28.0,
+    422.0,
+    155.5
+  ],
+  "front_setting_nut_start_y_mm": 388.97,
+  "retaining_nut_start_y_mm": 394.8,
+  "retaining_nut_thickness_mm": 1.55,
+  "tower_nut_thickness_mm": 1.5,
+  "cam_arrest_lead_in_mm": 0.2,
+  "maximum_support_force_target_N": 0.1,
+  "steel_modulus_assumption_MPa": 190000,
+  "metal_density_upper_g_per_mm3": 0.0079,
+  "carrier_to_underside_mm": 3.0,
+  "support_pin_diameter_mm": 3.0
+}

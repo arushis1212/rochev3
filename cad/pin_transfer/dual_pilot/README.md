@@ -13,3 +13,9 @@ The 3.800 mm first shaft extends 0.800 mm behind the original nose. The second s
 The STEP bodies show both pin noses in their loaded poses. The three translations give nominal clearances to the older stationary fabric of 0.009298, 0.093104 and 0.135421 mm. These values apply to a fixed-boundary fixture with a 0.30 mm yarn radius and the included material centerlines.
 
 Run `python examples/dual_pilot_load.py` from the repository root with NumPy and SciPy installed. The script computes continuous pin-to-fabric distance over each translation. It then reconstructs local force balance from elastic stretching, bending, gravity, older-yarn contact and contact with the two metal surfaces. It checks finite-shaft crossings in the closed and open receiver poses. World coordinates, material coordinates and rest lengths in the data file use millimetres. The numbers describe a simulation.
+
+## Marked yarn during jaw opening
+
+With the second pilot backed off 0.0275 mm, the solver frees the translation and rotation of the section at material coordinate 1073 mm. Fifteen successive angular increments carry the jaw from 0.106400° to 0.150000°. The marked section moves **0.577094 µm** while both pins remain threaded and loaded. At the last pose the first pin carries 150.574448 µN and the second carries 1.382681 µN.
+
+The same example reads `marked_slip.npz` and interpolates the original material label in each saved centerline. It checks the finite shaft intersections, the pin-to-yarn contact distances, the elastic force balance at both ends of each contacting element, and the 0.22 crown-friction bound. The greatest pin-contact node residual across these poses is 0.992245 µN. This benchmark covers the beginning of slip in a simulated fixture with fixed older fabric and two fixed outer yarn endpoints. The model uses 1 N/mm crown normal stiffness and 0.5 N/mm tangential stiffness.

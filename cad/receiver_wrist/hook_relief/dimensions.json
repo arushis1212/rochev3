@@ -1,0 +1,30 @@
+{
+  "description": "Candidate relief of the second (local +v) hook face, machining the detached original receiving hook. Local u,v,w in mm.",
+  "nominal_cutter_diameter_mm": 0.5,
+  "center_uv_mm": [
+    1.34,
+    -0.11
+  ],
+  "per_setup_uv_error_mm": [
+    0.01,
+    0.01
+  ],
+  "effective_tool_radius_error_mm": 0.005,
+  "entry_depth_each_side_mm": 0.9,
+  "per_setup_depth_error_mm": 0.02,
+  "blank_half_thickness_mm": 0.8128,
+  "original_floor_v_mm": -0.31,
+  "outer_floor_v_mm": -0.62,
+  "primary_cheek_u_mm": 1.04,
+  "capture_center_uvw_mm": [
+    1.34,
+    -0.01,
+    0
+  ],
+  "protected_pressure_offsets_w_mm": [
+    -0.025,
+    0.025
+  ],
+  "nominal_yarn_radius_mm": 0.3,
+  "shop_acceptance": "Measure the finished cut and register each setup to the same part datums. Position, size and depth allowances are proposed inspection limits. Stock, burrs, runout, compliance and textile fit require physical measurement."
+}

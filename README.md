@@ -18,6 +18,8 @@ An overhead cam opens the outlet vertically while a keyed carriage continues the
 
 Two flush outlet shoes move under a profiled cam while the fixed lips guide the yarn. The example reconstructs one driven stroke and its roller path from the dimensions used to generate the CAD. [Outlet shoe and drive](cad/outlet_shoe/README.md)
 
+A receiving hook with a 0.50 mm side relief keeps a flat bearing face for the yarn. Its three-site grip benchmark balances force and moment at 372 simulated jaw positions. [Hook CAD, tolerances and load replay](cad/receiver_wrist/hook_relief/README.md)
+
 A seven-leg jaw trajectory passes through both measured loop openings in sequence. The example includes the loop centerlines, the receiver and station STEP files, and a test that replays the clearance against 752 components. [Replay the two-aperture path](docs/CASTOFF.md#aiming-the-receiver-through-both-held-loops)
 
 A tilted receiver can reach both parked yarn loops in the nominal model. Its two fingers enter on parallel paths, and a crossbolt closes the opening around a strand from each loop. At a stationary 2.060672 mm gate opening, the model resolves 3.227 mN of normal load on the receiving needle. A transient replay lets both yarn spans move, finds their first mutual contact, and reconstructs the load on the needle over 132 time steps. [Reproduce the receiver geometry](docs/TWO_LOOP_RECEIVER.md)

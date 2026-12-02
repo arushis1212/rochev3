@@ -1,0 +1,62 @@
+{
+  "spring": {
+    "spring_torque_Nmm": 0.0072,
+    "calibrated_rate_Nmm_rad": 0.015733606396217358,
+    "relative_leg_set_deg": 5.077380100344548,
+    "equivalent_bench_mass_g_at_1mm": 0.7341956733441084,
+    "torque_at_minus75_deg_Nmm": 0.02779524261201243,
+    "twice_open_target_Nmm": 0.05559048522402486,
+    "calculated_wire_bending_stress_at_minus75_deg_MPa": 710.648178390335,
+    "required_half_arc_bond_mean_shear_MPa": 8.427241093465494,
+    "nominal_opening_ID_mm": 0.4840730375426621
+  },
+  "common_torque_Nmm": [
+    0.0038819500170433692,
+    0.011320994553028244
+  ],
+  "registered_mark_mm": 1073.0,
+  "mark_receiver_mm": [
+    1.3399999999999934,
+    -0.009999999999995568,
+    0.2000000000000023
+  ],
+  "pivot_receiver_mm": [
+    2.49,
+    -0.15,
+    0.0
+  ],
+  "terminal_residual_N": 3.503964160618267e-07,
+  "force_limit_N": 1e-06,
+  "static_friction": 0.22,
+  "line_pressure_N_per_mm": 0.35,
+  "per_body_normal_N": 0.08,
+  "ray_count": 48,
+  "entry_numeric_tolerance": 1e-09,
+  "force_unit_terminal": "mN",
+  "moment_unit_terminal": "mN mm",
+  "terminal_material_range_mm": [
+    1043.3657821264046,
+    1122.7942844835416
+  ],
+  "held_material_interval_mm": [
+    1072.547258391611,
+    1073.0687517544375
+  ],
+  "crossing_signs": {
+    "L0": [
+      1,
+      -1
+    ],
+    "L1": [
+      1,
+      -1
+    ]
+  },
+  "registered_endpoint_max_shift_mm": 1.628695214548006e-14,
+  "sha256": {
+    "hook.step": "4563b3d2a86a2de7eb6e02f1250d8e586899c4510ed48e1e41098fc9ed646339",
+    "jaw.step": "87c359efcd185c7e822ea92b807df0cea753b308c5368dd3568912575d9a3b1b",
+    "terminal.npz": "126328087c92a87df6c45f3624866d377540fc8c1b82a0b70474736173ce7372",
+    "entry.json": "2be8d830670f9940da8da3db6b8b395fdc1e860dba23cbee041775d2bd8d2287"
+  }
+}

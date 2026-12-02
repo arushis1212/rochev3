@@ -6,6 +6,8 @@ Roche explores how constrained yarn paths and repeatable tool motions can handle
 a deformable material without cameras. The first application is a manually
 actuated research prototype for stitch and swatch development.
 
+The receiver’s torsion spring holds the same marked yarn at a closing torque of 0.0072 N·mm. The benchmark checks 71 simulated grip positions and reconstructs the force balance at a four-crossing terminal pose. [Receiver CAD, spring setting and force replay](cad/receiver_spring_set/README.md)
+
 Two steel pins share the load of a single yarn bight as the receiver opens. The fixture includes both pin solids, the marked yarn geometry, and a reproducible force calculation for the closed and open poses. [Pin-transfer CAD and benchmark](cad/pin_transfer/dual_pilot/README.md)
 
 A three-land spindle register locates the spring-loaded jaw. A replay of 51 simulated load states checks bearing play, yarn compression and resistance to slip. The example includes the assumed contact stiffness and a procedure for measuring it on the intended yarn. [CAD and dimensions](cad/receiver_wrist/registered_squeeze) · [Contact model](examples/sprung_receiver.py)

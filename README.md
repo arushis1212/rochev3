@@ -34,6 +34,8 @@ A seven-leg jaw trajectory passes through both measured loop openings in sequenc
 
 A four-crown receiver holds a marked yarn during 0.20 mm of keeper withdrawal in a simulated load case. Its bench fixture includes the revised hook, moving jaw and finite cheek pressure distribution. [Download the parts and replay the forces](cad/receiver_wrist/four_crown/withdrawal/README.md)
 
+A second receiver geometry registers the same marked yarn at 14 positions on a moving-feeder trajectory. The benchmark reconstructs the applied load from the modeled contact forces and positions and checks the native STEP surfaces. [Replay the registered-entry jaw](cad/receiver_wrist/registered_entry/README.md)
+
 A tilted receiver can reach both parked yarn loops in the nominal model. Its two fingers enter on parallel paths, and a crossbolt closes the opening around a strand from each loop. At a stationary 2.060672 mm gate opening, the model resolves 3.227 mN of normal load on the receiving needle. A transient replay lets both yarn spans move, finds their first mutual contact, and reconstructs the load on the needle over 132 time steps. [Reproduce the receiver geometry](docs/TWO_LOOP_RECEIVER.md)
 
 The downloadable **D26-T17-S3-indexed-candidate** machine assembly contains **692 installed native solids**.

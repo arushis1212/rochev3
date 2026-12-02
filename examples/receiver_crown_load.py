@@ -7,8 +7,8 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def verify():
-    case = json.loads((ROOT / 'cad/receiver_wrist/four_crown/calibration.json').read_bytes())
+def verify(path=ROOT / 'cad/receiver_wrist/four_crown/calibration.json'):
+    case = json.loads(path.read_bytes())
     normals = np.array(case['face_normal_directions'])
     advance = np.array(case['crown_advance_mm'])
     forces = np.array(case['contact_tractions_N'])

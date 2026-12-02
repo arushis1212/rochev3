@@ -1,0 +1,163 @@
+{
+  "purpose": "Four-crown and finite cheek contact at 0.20 mm keeper withdrawal",
+  "yarn_radius_mm": 0.3,
+  "contact_order": [
+    "fixed left",
+    "fixed floor",
+    "moving lower V face",
+    "moving upper V face"
+  ],
+  "face_normal_directions": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      -0.8191520442889918,
+      0.573576436351046,
+      0.0
+    ],
+    [
+      -0.8191520442889918,
+      -0.573576436351046,
+      0.0
+    ]
+  ],
+  "force_center_from_pivot_mm": [
+    -1.1500000000000001,
+    0.13999999999999999,
+    0.0
+  ],
+  "crown_advance_mm": [
+    0.003937976,
+    0.000778799,
+    0.015959355,
+    0.019316201
+  ],
+  "axial_pressure_centers_mm": [
+    0.21,
+    0.22999999999999998,
+    0.087004719,
+    -0.164
+  ],
+  "crown_radius_mm": [
+    0.12,
+    0.12,
+    0.12,
+    0.037
+  ],
+  "normal_stiffness_N_per_mm": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "friction": 0.22,
+  "required_force_N": [
+    -0.022995750186659593,
+    -0.0006199603892443725,
+    3.384157616397454e-05
+  ],
+  "required_moment_Nmm": [
+    -0.004215310002799641,
+    0.0025854339101777715,
+    1.0441647546599597e-16
+  ],
+  "required_jaw_torque_Nmm": 0.005805735,
+  "contact_tractions_N": [
+    [
+      0.003937976,
+      0.0002957174088226447,
+      0.0006335081542965662
+    ],
+    [
+      7.446737558426063e-06,
+      0.000778799,
+      0.00015642252699933965
+    ],
+    [
+      -0.012014853028180228,
+      0.0106652979314345,
+      0.002626081013367146
+    ],
+    [
+      -0.014926319896037791,
+      -0.012359774729501517,
+      -0.0033821701184990776
+    ]
+  ],
+  "keeper_travel_mm": 0.2,
+  "cheek_normal_direction": [
+    1,
+    0,
+    0
+  ],
+  "cheek_bearing": [
+    {
+      "material_interval_mm": [
+        1072.6615437401942,
+        1072.6734841362056
+      ],
+      "world_contact_length_mm": 0.0119370313164728,
+      "on_single_trimmed_face_mm": 0.0119370313164728,
+      "normal_force_N": 0.002316064284682381,
+      "normal_line_pressure_N_per_mm": 0.1940234739508701
+    },
+    {
+      "material_interval_mm": [
+        1072.6734841362056,
+        1072.6854245322168
+      ],
+      "world_contact_length_mm": 0.01193703131624551,
+      "on_single_trimmed_face_mm": 0.01193703131624551,
+      "normal_force_N": 0.004087171750479578,
+      "normal_line_pressure_N_per_mm": 0.34239432252449636
+    },
+    {
+      "material_interval_mm": [
+        1072.6854245322168,
+        1072.6973649282281
+      ],
+      "world_contact_length_mm": 0.011937031316472854,
+      "on_single_trimmed_face_mm": 0.011937031316472854,
+      "normal_force_N": 0.004087171750557408,
+      "normal_line_pressure_N_per_mm": 0.34239432252449536
+    },
+    {
+      "material_interval_mm": [
+        1072.6973649282281,
+        1072.7093053242395
+      ],
+      "world_contact_length_mm": 0.0119370313164728,
+      "on_single_trimmed_face_mm": 0.0119370313164728,
+      "normal_force_N": 0.004087171750557408,
+      "normal_line_pressure_N_per_mm": 0.34239432252449686
+    },
+    {
+      "material_interval_mm": [
+        1072.7093053242395,
+        1072.7212457202509
+      ],
+      "world_contact_length_mm": 0.011937031316472854,
+      "on_single_trimmed_face_mm": 0.011937031316472854,
+      "normal_force_N": 0.004087171750557408,
+      "normal_line_pressure_N_per_mm": 0.34239432252449536
+    },
+    {
+      "material_interval_mm": [
+        1072.7212457202509,
+        1072.7331861162622
+      ],
+      "world_contact_length_mm": 0.0119370313164728,
+      "on_single_trimmed_face_mm": 0.0119370313164728,
+      "normal_force_N": 0.004087171750557408,
+      "normal_line_pressure_N_per_mm": 0.34239432252449686
+    }
+  ]
+}

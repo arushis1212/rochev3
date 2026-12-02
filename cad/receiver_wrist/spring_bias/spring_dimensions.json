@@ -1,0 +1,14 @@
+{
+  "round_music_wire_d_mm": 0.0762,
+  "installed_closed_mean_D_mm": 0.57,
+  "active_coils_at_closed": 12,
+  "closed_pitch_mm": 0.104,
+  "first_coil_center_w_mm": 0.92,
+  "mandrel_d_mm": 0.4,
+  "leg_free_lengths_mm": [
+    0.25,
+    0.29
+  ],
+  "E_reference_MPa": 206000,
+  "nominal_closed_torque_Nmm": 0.0053
+}

@@ -20,6 +20,8 @@ Two flush outlet shoes move under a profiled cam while the fixed lips guide the 
 
 A removable front crank picks up the accumulator carriage and transfers its weight to a straight service pin. [See the crank CAD and replay its five poses](cad/accumulator_service/README.md)
 
+A split-spindle spring mechanism biases the original two-wall hook through twelve loaded receiver poses. [Spring CAD and closing-torque benchmark](cad/receiver_wrist/spring_bias/README.md)
+
 A receiving hook with a 0.50 mm side relief keeps a flat bearing face for the yarn. Its three-site grip benchmark balances force and moment at 372 simulated jaw positions. [Hook CAD, tolerances and load replay](cad/receiver_wrist/hook_relief/README.md)
 
 A seven-leg jaw trajectory passes through both measured loop openings in sequence. The example includes the loop centerlines, the receiver and station STEP files, and a test that replays the clearance against 752 components. [Replay the two-aperture path](docs/CASTOFF.md#aiming-the-receiver-through-both-held-loops)

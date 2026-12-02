@@ -16,6 +16,8 @@ The open-eye clearance example follows the same strand through three consecutive
 
 In a simulation starting with the yarn captured, the hook pulls 11.95 mm of additional yarn through a foundation loop while retaining the prior loop. A 0.48 mm guide withdrawal exposes the captured fold. The guide then returns to park in four movements, including a 0.793 mm hook backoff that gives the working yarn room to clear the foundation. The parked gap measures 0.368 mm. [Reproduce the first draw](docs/CLOSED_HOOK_RETURN.md#following-two-yarn-marks-through-the-foundation) · [Replay the parking sequence](docs/CLOSED_HOOK_RETURN.md#parking-the-guide)
 
+The original steel hook supports a moving 0.600 mm yarn element at its edge. A runnable benchmark reconstructs the approach, calculates the normal impulse from the two yarn-node masses, and checks the complete contact trajectory against the hook STEP. Run `python -m examples.hook_edge_impact` with the CAD environment. [Impact calculation](examples/hook_edge_impact.py) · [Source hook](cad/side_entry/S1-aux-hook.step)
+
 A spring-loaded cam and a 0.8 mm steel pushrod brake the receiver fork. The subassembly includes the generated cam flank, both guide rails and a benchmark that starts the modeled fork at 181 mm/s. A separate indexed latch holds the receiver under load and moves out of the yarn path for cast-off. [Fork brake and simulation](cad/fork_brake/README.md) · [Indexed latch and native interface tests](cad/indexed_latch/README.md)
 
 An overhead cam opens the outlet vertically while a keyed carriage continues the horizontal feed. The two-axis model includes the spring-loaded roller, both outlet pads, and the stroke calculation. [Outlet lift and motion benchmark](cad/outlet_lift/README.md)

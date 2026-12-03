@@ -9,8 +9,9 @@ Run these offline checks from this directory with Python 3.
 ```sh
 python3 -B nip_span.py
 python3 -B check_equilibrium.py
+python3 -B face_split.py
 ```
 
 The first calculation gives the one-dimensional minimum grip stiffness with material moving past the pad edge. At a 63.392 mN planar pull, a 2 N axial yarn stiffness and 0.05 mm allowable motion, the two flat faces need a combined shear stiffness of **0.857 N/mm²** under this reduced model. This value is per millimetre of registered yarn per millimetre of relative displacement. [Input values](input.json)
 
-The second calculation independently reconstructs three-dimensional rod forces, bending, weight, distributed face compression and shear, finite lip contact, and all active pulley normals. The model operating point uses **1.4 N/mm²** combined tangential stiffness and **4 N/mm²** compression stiffness per face. Each face carries about **1.19 N**. A static contact coefficient of **0.1531** covers the computed shear load everywhere under these constitutive assumptions. The outlet position is prescribed. Actual yarn compression, pre-slip tangential stiffness, friction and creep are specimen properties that can be measured on the installed pads.
+The second calculation independently reconstructs three-dimensional rod forces, bending, weight, distributed face compression and shear, finite lip contact, and all active pulley normals. The model operating point uses **1.4 N/mm²** combined tangential stiffness and **4 N/mm²** compression stiffness per face. Each face carries about **1.19 N**. The required static coefficient depends on how the faces share shear. It is **0.1531** when the two tractions are proportional to normal pressure, **0.1569** for equal tangential stiffness and **0.3137** to cover every nonnegative share at this operating point. The third calculator checks the two faces separately. The outlet position is prescribed. Actual yarn compression, pre-slip tangential stiffness, friction and creep are specimen properties that can be measured on the installed pads.

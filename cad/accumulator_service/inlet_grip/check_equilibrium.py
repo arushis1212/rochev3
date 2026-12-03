@@ -32,9 +32,13 @@ def integrate(a,b,n=4):
         for u,w in ((-math.sqrt(.6),5/9),(0.,8/9),(math.sqrt(.6),5/9)):
             yield a+h*(i+.5+.5*u),.5*h*w
 
-def evaluate(d):
+def evaluate(d, *, steel_node_forces=()):
     q=d['yarn_xyz_mm'];s=d['material_mm']
     f=rod_load(d['upstream_two_xyz_mm']+q,d['upstream_two_material_mm']+s,d['EA_N'],d['B_Nmm2'],d['density_g_per_m']*.00000980665)[2:]
+    for node, force in steel_node_forces:
+        if not 0 <= node < len(f) or len(force) != 3:
+            raise ValueError('Expected a force vector at a material node')
+        put(f, node, force)
     # Finite three-pulley contacts are closest points of the actual yarn segments.
     z=d['carriage_z_mm'];balance_z=-d['carriage_weight_N'];groove_gap=0.
     for k,i,load in d['pulley_contacts']:

@@ -20,3 +20,5 @@ The terminal calculation solves the finite-contact linear program again on a 129
 ## Spring setting
 
 The existing 12-turn spring uses 0.0762 mm round wire and a 0.570 mm mean closed coil diameter. Its calculated rate is 0.0157336 N·mm/rad. The proposed installed torque corresponds to a **5.077°** increase in free leg angle relative to the 0.005805735 N·mm setting. A 0.7342 g mass at a horizontal 1.000 mm lever provides the nominal calibration torque in standard gravity. At 75° of opening, the calculated torque is 0.027795 N·mm and the corrected wire bending stress is 711 MPa. The corresponding twice-opening joint proof target is 0.055590 N·mm. [Spring and joint calculations](design.json)
+
+The G06 equilibrium example follows the yarn from the registered jaw, through the exit insert and into the G01 tube. It calculates the downstream support force with 124 yarn nodes free to move. [Yarn equilibrium through G06](../guide_transfer/g06_equilibrium/README.md)

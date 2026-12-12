@@ -8,6 +8,8 @@ actuated research prototype for stitch and swatch development.
 
 The receiver’s torsion spring holds the same marked yarn at a closing torque of 0.0072 N·mm. The benchmark checks 71 simulated grip positions and reconstructs the force balance at a four-crossing terminal pose. [Receiver CAD, spring setting and force replay](cad/receiver_spring_set/README.md)
 
+A plate-contact example calculates how much of each yarn segment presses on the knockover plate and replays the resulting load at two simulated positions. [Plate force calculation](cad/guide_transfer/knockover_contact/README.md)
+
 Two steel pins share the load of a single yarn bight as the receiver opens. The fixture includes both pin solids, the marked yarn geometry, and a reproducible force calculation for the closed and open poses. [Pin-transfer CAD and benchmark](cad/pin_transfer/dual_pilot/README.md) · [Force bounds on both pins with the original yarn mark held](cad/pin_transfer/registered_pilots/README.md)
 
 A distributed-contact calculation follows six millimetres of yarn in the brass inlet under load from the three-pulley feeder. It computes the grip stiffness, friction and registered displacement at the modeled operating point. [Inlet geometry and force replay](cad/accumulator_service/inlet_grip/README.md)

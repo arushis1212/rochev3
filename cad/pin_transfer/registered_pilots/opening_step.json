@@ -1,0 +1,19 @@
+{
+  "start_deg": 0.172,
+  "end_deg": 0.174,
+  "first_pin_travel_mm": 0.00017500000000000013,
+  "shaft_load_bounds_uN": [
+    [
+      1.2924474444107115,
+      2.0723949992201476
+    ],
+    [
+      14.326833994961362,
+      15.046221623040623
+    ]
+  ],
+  "peak_force_residual_uN": 0.8783997740060556,
+  "marked_edge_displacement_mm": 0.0,
+  "motor_torque_Nmm": -0.003972431163229774,
+  "yarn_displacement_max_mm": 0.0004262640826182539
+}

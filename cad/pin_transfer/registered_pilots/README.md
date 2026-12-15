@@ -9,3 +9,11 @@ The archive contains yarn and shaft geometry, undeformed segment lengths, two co
 ## Coordinated opening with both pins loaded
 
 The modeled jaw opens from 0.172° to 0.174° while the first pin advances 0.000175 mm and the second pin stays at its registered position. The marked yarn edge remains between the crowns. Surrounding yarn moves up to 0.000426 mm. A 48-direction contact calculation gives positive reaction intervals of 1.292–2.072 µN and 14.327–15.046 µN on the two shafts. The largest component of force imbalance is 0.8784 µN. This result describes two neighboring fixture poses with a 0.0095 N·mm spring preload. Accuracy of the physical pin drive at this scale is a bench measurement. [Operating point](opening_step.json)
+
+## Pin approach through a held swatch
+
+A 0.100 mm transverse backstep sets the supply-side pin on its insertion line. The pin then travels along its own axis. For this motion the union of the rounded shaft positions is a single capsule. The minimum surface clearance is the distance from its centerline segment to the nearest yarn segment, less the pin and yarn radii of 0.35 and 0.30 mm.
+
+Run `python3 axial.py` in this directory. The program checks both endpoints of each segment against the opposite segment and the interior closest pair. It finds **0.068844127 mm** of clearance at edge 660. The result agrees with the CAD sweep to within 0.00000001 mm. The [geometry sample](axial.json) includes 17 nearby edges. A bounding-box test on the full 1,146-edge chart placed the other 1,129 at least 0.532767 mm away after accounting for both radii.
+
+This is a nominal axial approach with the yarn held still. The transverse move into bearing and the loaded jaw opening use separate calculations.

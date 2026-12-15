@@ -10,6 +10,8 @@ The receiver’s torsion spring holds the same marked yarn at a closing torque o
 
 A plate-contact example calculates how much of each yarn segment presses on the knockover plate and replays the resulting load at two simulated positions. [Plate force calculation](cad/guide_transfer/knockover_contact/README.md)
 
+[Check pin insertion clearance](cad/pin_transfer/registered_pilots/README.md#pin-approach-through-a-held-swatch) with a standalone Python calculation for a rounded steel pin approaching a held loop.
+
 Two steel pins share the load of a single yarn bight as the receiver opens. The fixture includes both pin solids, the marked yarn geometry, and a reproducible force calculation for the closed and open poses. [Pin-transfer CAD and benchmark](cad/pin_transfer/dual_pilot/README.md) · [Force bounds on both pins with the original yarn mark held](cad/pin_transfer/registered_pilots/README.md)
 
 A distributed-contact calculation follows six millimetres of yarn in the brass inlet under load from the three-pulley feeder. It computes the grip stiffness, friction and registered displacement at the modeled operating point. [Inlet geometry and force replay](cad/accumulator_service/inlet_grip/README.md)

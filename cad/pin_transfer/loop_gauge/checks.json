@@ -1,0 +1,61 @@
+{
+  "revision": "F2-A",
+  "parts": [
+    {
+      "name": "base",
+      "box_mm": [
+        76.00000020000002,
+        48.0000002,
+        6.600000200000009
+      ],
+      "volume_mm3": 11885.759999999997,
+      "mesh": {
+        "facets": 76,
+        "volume_mm3": 11885.75986308254
+      }
+    },
+    {
+      "name": "slide",
+      "box_mm": [
+        30.50000020000001,
+        8.000000200000008,
+        8.000059501068984
+      ],
+      "volume_mm3": 1364.3035399670614,
+      "mesh": {
+        "facets": 680,
+        "volume_mm3": 1364.3039870630646
+      }
+    }
+  ],
+  "print_quantities": [
+    1,
+    2
+  ],
+  "assembly_stations": [
+    {
+      "pose": "entry",
+      "centers_mm": 3.9857498878227826,
+      "inside_mm": 3.2857498878227824,
+      "outside_mm": 4.685749887822783
+    },
+    {
+      "pose": "first_spread",
+      "centers_mm": 4.293216391756709,
+      "inside_mm": 3.593216391756709,
+      "outside_mm": 4.993216391756709
+    },
+    {
+      "pose": "both_spread",
+      "centers_mm": 5.002841720298511,
+      "inside_mm": 4.3028417202985105,
+      "outside_mm": 5.702841720298511
+    }
+  ],
+  "slide_separation_bound_mm": 0.3593008037019274,
+  "max_stop_intersection_mm3": 0.0,
+  "nominal_side_allowance_mm": 0.2,
+  "minimum_pin_wall_mm": 1.15,
+  "full_density_volume_cm3": 14.61436707993412,
+  "scope": "Nominal isolated gauge. Sliding fit, pin retention, loop response and print accuracy require physical measurement."
+}

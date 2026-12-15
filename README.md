@@ -10,6 +10,8 @@ The receiver’s torsion spring holds the same marked yarn at a closing torque o
 
 A plate-contact example calculates how much of each yarn segment presses on the knockover plate and replays the resulting load at two simulated positions. [Plate force calculation](cad/guide_transfer/knockover_contact/README.md)
 
+**[Build the two-pin loop gauge](cad/pin_transfer/loop_gauge/README.md)** with one printed base, two identical slides and two smooth 0.70 mm pins. The bench experiment follows a marked loop as the pin centers spread from 3.986 to 5.003 mm. The build folder includes STL files, STEP assemblies and a trial sheet.
+
 [Check pin insertion clearance](cad/pin_transfer/registered_pilots/README.md#pin-approach-through-a-held-swatch) with a standalone Python calculation for a rounded steel pin approaching a held loop.
 
 Two steel pins share the load of a single yarn bight as the receiver opens. The fixture includes both pin solids, the marked yarn geometry, and a reproducible force calculation for the closed and open poses. [Pin-transfer CAD and benchmark](cad/pin_transfer/dual_pilot/README.md) · [Force bounds on both pins with the original yarn mark held](cad/pin_transfer/registered_pilots/README.md)

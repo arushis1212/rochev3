@@ -1,0 +1,53 @@
+{
+  "revision": "F2-A",
+  "units": "mm",
+  "purpose": "Bench gauge for loop entry and spread. No axial drive or machine attachment.",
+  "base_xy": [
+    76.0,
+    48.0
+  ],
+  "origin_xy": [
+    40.0,
+    34.0
+  ],
+  "base_thickness": 3.0,
+  "runner_length": 29.0,
+  "runner_width": 8.0,
+  "nose_half_width": 1.5,
+  "nose_length": 3.0,
+  "taper_end": 8.0,
+  "runner_thickness": 6.0,
+  "pilot_diameter": 0.6,
+  "guide_start": 10.0,
+  "guide_width": 2.4,
+  "guide_height": 3.6,
+  "side_allowance": 0.2,
+  "end_stop": 3.0,
+  "thumb_length": 7.0,
+  "thumb_height": 2.0,
+  "thumb_center": 19.0,
+  "pin_diameter": 0.7,
+  "nominal_yarn_diameter": 0.6,
+  "stations": [
+    {
+      "station": 1,
+      "bearing_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "angle_deg": 0.0,
+      "start_shim_mm": 0.3078574251324434,
+      "top_above_slide_mm": 4.1499999999999995
+    },
+    {
+      "station": 2,
+      "bearing_xy_mm": [
+        -4.981538400099158,
+        -0.46119458658675105
+      ],
+      "angle_deg": -136.0,
+      "start_shim_mm": 0.9639156831609775,
+      "top_above_slide_mm": 4.474699939184453
+    }
+  ]
+}

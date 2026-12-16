@@ -24,3 +24,24 @@ The shoe supplies one short horizontal pulse. Normal force comes from the oppose
 ## Accumulator travel
 
 The downstream draw can use yarn stored around a moving pulley. In the supplied 92-node geometry, raising the pulley from 162.900 to 190.000 mm releases 52.515 mm of donor material if each edge retains its initial strain. Run `python -m examples.accumulator_storage` to reproduce the finite-travel calculation. The unit test also checks the exact two-to-one ratio for ideal parallel spans. This example quantifies available storage. How much yarn reaches the hook depends on contact, grip and the timing of outlet release. [Registered centerline and material marks](accumulator.json) · [Storage benchmark](../../benchmarks/test_accumulator_storage.py)
+
+## Following two material marks at the outlet
+
+Run `python -m examples.marked_span` in the project root with Python 3.10+.
+The [sample coordinates](marked_span.json) follow two material marks through
+a 4 µs interval of a simulated closed-pad startup. Each computation starts
+from the same moving state. The two marks are 0.693460582 mm apart in the
+relaxed yarn. Their distance in space changes as the yarn moves under load.
+
+For current separation ℓ and material spacing L, the discrete rod model uses
+ε = (ℓ − L)/L, signed axial force F = EA ε and stored energy U = EA L ε²/2.
+EA = 2 N is the assumed axial rigidity. Positive values of F denote tension.
+The 512-step trajectory goes from +0.221839 N to −0.078115 N, crossing zero
+between the 29.75 and 30.25 µs samples. Over the nine sample times, the
+largest difference from the 256-step calculation is 0.52333 µN.
+
+This is the internal axial force in one element. The shoes carry the resultant
+of distributed contact loads. A negative value describes centerline shortening
+in the elastic model. A physical yarn can also buckle or rearrange its fibers.
+[Replay tests](../../benchmarks/test_marked_span.py) check coordinate invariance,
+energy, sign and the effect of time refinement.

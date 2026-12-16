@@ -6,6 +6,8 @@ Roche explores how constrained yarn paths and repeatable tool motions can handle
 a deformable material without cameras. The first application is a manually
 actuated research prototype for stitch and swatch development.
 
+[Follow two yarn marks through the outlet](cad/outlet_shoe/README.md#following-two-material-marks-at-the-outlet) and reproduce the simulated change from tension to compression with a standard-library Python example.
+
 The receiver’s torsion spring holds the same marked yarn at a closing torque of 0.0072 N·mm. The benchmark checks 71 simulated grip positions and reconstructs the force balance at a four-crossing terminal pose. [Receiver CAD, spring setting and force replay](cad/receiver_spring_set/README.md)
 
 A plate-contact example calculates how much of each yarn segment presses on the knockover plate and replays the resulting load at two simulated positions. [Plate force calculation](cad/guide_transfer/knockover_contact/README.md)
